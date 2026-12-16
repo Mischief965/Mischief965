@@ -434,6 +434,41 @@ summary{
 
 }
 
+/* 모바일 전용 슬라이드 애니메이션 */
+
+@media (max-width: 768px) {
+
+    .slide-container {
+        overflow: hidden;
+        position: relative;
+    }
+
+    .slide-container img {
+        transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .slide-out-left {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    .slide-out-right {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    .slide-in-left {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    .slide-in-right {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+}
+
 /* 텍스트 드래그 방지 */
 body{
     -webkit-user-select: none;
