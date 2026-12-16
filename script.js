@@ -2,82 +2,82 @@ const images = [
 
     {
 src:"images/gallery/016.jpg",
-caption:"설명16"
+caption:"Billy Maximoff 낙서"
 },
 
     {
 src:"images/gallery/015.jpg",
-caption:"설명15"
+caption:"트최그(글씨X)"
 },
 
     {
 src:"images/gallery/014.jpg",
-caption:"설명14"
+caption:"트최그"
 },
     
 {
 src:"images/gallery/013.jpg",
-caption:"설명13"
+caption:"낙서"
 },
 
     {
 src:"images/gallery/012.jpg",
-caption:"설명12"
+caption:"추석기념 로키실비"
 },
 
     {
 src:"images/gallery/011.jpg",
-caption:"설명11"
+caption:"로키 전신 합작 크롭"
 },
 
     {
 src:"images/gallery/010.jpg",
-caption:"설명10"
+caption:"로키 전신 합작"
 },
     
 {
 src:"images/gallery/009.jpg",
-caption:"설명9"
+caption:"맘찍한 트친 그림그려주기"
 },
 
 {
 src:"images/gallery/008.jpg",
-caption:"설명8"
+caption:"miss you"
 },
 
 {
 src:"images/gallery/007.jpg",
-caption:"설명7"
+caption:"未来で待ってる。"
 },
 
 {
 src:"images/gallery/006.jpg",
-caption:"설명6"
+caption:"로키실비"
 },
 
 {
 src:"images/gallery/005.jpg",
-caption:"설명5"
+caption:"아스가르드 4남매"
 },
 
 {
 src:"images/gallery/004.jpg",
-caption:"설명4"
+caption:"로키 키우기"
 },
 
 {
 src:"images/gallery/003.jpg",
-caption:"설명3"
+caption:"Sophia Di Martino"
 },
 
 {
 src:"images/gallery/002.jpg",
-caption:"설명2"
+caption:"버키"
 },
 
 {
 src:"images/gallery/001.jpg",
-caption:"설명1"
+caption:"버키 낙서"
 }
 
 ];
