@@ -99,18 +99,71 @@ function updateImage() {
     document.getElementById("caption").textContent = images[current].caption;
 }
 
+// function changeImage(step) {
+//    current += step;
+
+//    if (current < 0) {
+//        current = images.length - 1;
+//    }
+
+//    if (current >= images.length) {
+//        current = 0;
+//    }
+
+//    updateImage();
+//}
+
 function changeImage(step) {
-    current += step;
 
-    if (current < 0) {
-        current = images.length - 1;
+    const img = document.getElementById("lightbox-img");
+
+    // PC에서는 기존 방식 그대로
+    if (window.innerWidth > 768) {
+
+        current += step;
+
+        if (current < 0) current = images.length - 1;
+        if (current >= images.length) current = 0;
+
+        updateImage();
+        return;
     }
 
-    if (current >= images.length) {
-        current = 0;
-    }
+    // 모바일 전용 애니메이션
+    if (img.classList.contains("animating")) return;
 
-    updateImage();
+    img.classList.add("animating");
+
+    const outClass = step > 0 ? "slide-out-left" : "slide-out-right";
+    const inClass = step > 0 ? "slide-in-left" : "slide-in-right";
+
+    img.classList.add(outClass);
+
+    setTimeout(() => {
+
+        current += step;
+
+        if (current < 0) current = images.length - 1;
+        if (current >= images.length) current = 0;
+
+        updateImage();
+
+        img.classList.remove(outClass);
+        img.classList.add(inClass);
+
+        requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+
+                img.classList.remove(inClass);
+
+                setTimeout(() => {
+                    img.classList.remove("animating");
+                }, 300);
+
+            });
+        });
+
+    }, 300);
 }
 
 document.addEventListener("keydown", function (e) {
