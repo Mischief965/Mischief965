@@ -1,5 +1,40 @@
 const images = [
 
+    {
+src:"images/gallery/016.jpg",
+caption:"설명16"
+},
+
+    {
+src:"images/gallery/015.jpg",
+caption:"설명15"
+},
+
+    {
+src:"images/gallery/014.jpg",
+caption:"설명14"
+},
+    
+{
+src:"images/gallery/013.jpg",
+caption:"설명13"
+},
+
+    {
+src:"images/gallery/012.jpg",
+caption:"설명12"
+},
+
+    {
+src:"images/gallery/011.jpg",
+caption:"설명11"
+},
+
+    {
+src:"images/gallery/010.jpg",
+caption:"설명10"
+},
+    
 {
 src:"images/gallery/009.jpg",
 caption:"설명9"
