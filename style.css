@@ -432,10 +432,6 @@ summary{
     max-height:75%;
 }
 
-.preview-gallery{  
-    grid-template-columns: repeat(3, 1fr);  
-}
-
 }
 
 /* 텍스트 드래그 방지 */
