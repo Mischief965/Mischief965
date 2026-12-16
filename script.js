@@ -135,7 +135,7 @@ function changeImage(step) {
     img.classList.add("animating");
 
     const outClass = step > 0 ? "slide-out-left" : "slide-out-right";
-    const inClass = step > 0 ? "slide-in-left" : "slide-in-right";
+    const inClass = step > 0 ? "slide-in-right" : "slide-in-left";
 
     img.classList.add(outClass);
 
