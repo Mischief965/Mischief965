@@ -180,6 +180,33 @@ if (gallery) {
 
 }
 
+// 모바일 터치 스와이프 기능
+
+let touchStartX = 0;
+let touchEndX = 0;
+
+const lightboxImg = document.getElementById("lightbox-img");
+
+lightboxImg.addEventListener("touchstart", function(e) {
+    touchStartX = e.changedTouches[0].screenX;
+});
+
+lightboxImg.addEventListener("touchend", function(e) {
+    touchEndX = e.changedTouches[0].screenX;
+
+    const difference = touchStartX - touchEndX;
+
+    if (Math.abs(difference) > 50) {
+
+        if (difference > 0) {
+            changeImage(1);
+        } else {
+            changeImage(-1);
+        }
+
+    }
+});
+
 
 const quotes = [
 
