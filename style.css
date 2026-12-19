@@ -77,7 +77,7 @@ h3{
 
 #quote{
     margin-top:30px;
-    color:#666;
+    color:#f07835;
     font-size:16px;
     line-height:1.5;
     flex:1;               /* 남은 공간 모두 사용 */
@@ -154,7 +154,7 @@ h3{
 
 .gallery-title span{
     font-size:30px;
-    color:#777;
+    color:#f07835;
     transition:.2s;
 }
 
