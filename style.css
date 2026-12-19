@@ -113,7 +113,7 @@ h3{
 
 .gallery-link a{
     text-decoration:none;
-    color:#000;
+    color:#f07835;
 }
 
 .gallery-link a:hover{
@@ -144,7 +144,7 @@ h3{
     justify-content:space-between;
     align-items:center;
 
-    color:#000;
+    color:#f07835;
     text-decoration:none;
 }
 
@@ -159,7 +159,7 @@ h3{
 }
 
 .gallery-title a:hover span{
-    color:#000;
+    color:#f07835;
     transform:rotate(90deg);
 }
 
@@ -168,7 +168,7 @@ h3{
     justify-content:space-between;
     align-items:flex-end;
 
-    border-bottom:1px solid #000;
+    border-bottom:1px solid #f07835;
     padding-bottom:5px;
     margin-bottom:20px;
 }
@@ -181,7 +181,7 @@ h3{
 
 .back-btn{
     text-decoration:none;
-    color:#000;
+    color:#f07835;
     font-size:18px;
 }
 
@@ -197,7 +197,7 @@ summary{
     list-style:none;
     font-size:20px;
     font-weight:normal;
-    border-bottom:1px solid #000;
+    border-bottom:1px solid #f07835;
     padding-bottom:5px;
     cursor:pointer;
     user-select:none;
